@@ -1,6 +1,6 @@
 import os
 
-SENTENCE = "Dad’s Hangover Chili: stir in three crushed tortilla chips right at the simmer so they melt into the gravy and hide the fact that you used canned beans."
+SENTENCE = "Sunday Hangover Chili: when the kitchen smells like stale lime and regret, stir in three crushed tortilla chips at the simmer so they melt into the gravy and hide the canned beans."
 
 def main():
     output_dirs = ["/output", "."]
